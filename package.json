@@ -2,7 +2,7 @@
   "name": "line-length-highlighter",
   "displayName": "Line Length Highlighter",
   "description": "Highlights lines exceeding the configured character limit.",
-  "icon": "icon.png",
+  "icon": "extension/icon.png",
   "version": "0.0.1",
   "publisher": "vaibhav-ankolekar",
   "engines": {
